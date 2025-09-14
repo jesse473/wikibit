@@ -90,13 +90,13 @@ export default function StakeScreen({ isWalletConnected }: StakeScreenProps) {
             key={plan.id}
             className={cn(
               "bg-gray-900 border-2 transition-all cursor-pointer",
-              selectedPlan === plan.id ? "border-yellow-400" : "border-gray-800 hover:border-gray-700",
+              selectedPlan === plan.id ? "border-white/10" : "border-gray-800 hover:border-gray-700",
             )}
             onClick={() => setSelectedPlan(plan.id)}
           >
             <div className="p-6">
               <div className="flex items-center justify-between mb-4">
-                <h3 className="text-xl font-bold">{plan.name}</h3>
+                <h3 className="text-xl text-white font-bold">{plan.name}</h3>
                 <div className={`bg-gradient-to-r ${plan.color} text-white px-3 py-1 rounded-full text-sm font-medium`}>
                   {plan.apy} Return
                 </div>
@@ -125,7 +125,7 @@ export default function StakeScreen({ isWalletConnected }: StakeScreenProps) {
                           className={cn(
                             selectedAmount === amount
                               ? "bg-gradient-to-r from-yellow-400 to-blue-500 text-black"
-                              : "border-gray-700 hover:bg-gray-800 bg-transparent",
+                              : "border-gray-700 hover:bg-gray-800 bg-transparent text-white",
                           )}
                           onClick={() => {
                             setSelectedAmount(amount)
@@ -166,7 +166,7 @@ export default function StakeScreen({ isWalletConnected }: StakeScreenProps) {
 
       {/* Info Card */}
       <Card className="bg-gray-900 border-gray-800 p-6">
-        <h3 className="text-lg font-semibold mb-4">How Staking Works</h3>
+        <h3 className="text-lg font-semibold text-white">How Staking Works</h3>
         <div className="space-y-3 text-sm text-gray-300">
           <div className="flex items-start gap-3">
             <div className="w-6 h-6 bg-yellow-400 rounded-full flex items-center justify-center text-black font-bold text-xs mt-0.5">

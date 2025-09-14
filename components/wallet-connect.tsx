@@ -177,7 +177,7 @@ export default function WalletConnect({ isConnected, onConnect, onDisconnect }: 
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
         <Button
-          className="bg-gradient-to-r from-yellow-400 to-blue-500 text-white hover:opacity-90 font-semibold"
+          className="bg-gradient-to-r from-yellow-400 to-blue-500 text-black hover:opacity-90 font-semibold"
           disabled={isConnecting}
         >
           <Wallet className="w-4 h-4 mr-2" />

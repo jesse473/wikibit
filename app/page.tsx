@@ -23,7 +23,7 @@ export default function WikiBitDApp() {
   const ActiveComponent = tabs.find((tab) => tab.id === activeTab)?.component || HomeScreen
 
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen max-w-[700px] mx-auto bg-black text-white">
       {/* Header */}
       <header className="flex items-center justify-between p-4 border-b border-gray-800">
         <div className="flex items-center gap-2">
@@ -48,7 +48,7 @@ export default function WikiBitDApp() {
       </main>
 
       {/* Bottom Navigation */}
-      <nav className="fixed bottom-0 left-0 right-0 bg-gray-900 border-t border-gray-800">
+      <nav className="fixed bg-black max-w-[700px] mx-auto bottom-0 left-0 right-0 border-t border-gray-800">
         <div className="flex items-center justify-around py-2">
           {tabs.map((tab) => {
             const Icon = tab.icon

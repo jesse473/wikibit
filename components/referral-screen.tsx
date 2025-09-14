@@ -17,15 +17,10 @@ const commissionStructure = [
   { level: "Level 3", commission: "1%", color: "bg-cyan-500", network: 0 },
   { level: "Level 4", commission: "1%", color: "bg-green-500", network: 0 },
   { level: "Level 5", commission: "1%", color: "bg-yellow-500", network: 0 },
-  { level: "Level 6", commission: "0.5%", color: "bg-orange-500", network: 0 },
-  { level: "Level 7", commission: "0.5%", color: "bg-red-500", network: 0 },
-  { level: "Level 8", commission: "0.5%", color: "bg-pink-500", network: 0 },
-  { level: "Level 9", commission: "0.5%", color: "bg-indigo-500", network: 0 },
-  { level: "Level 10", commission: "0.5%", color: "bg-gray-500", network: 0 },
 ]
 
 export default function ReferralScreen({ isWalletConnected }: ReferralScreenProps) {
-  const [referralLink] = useState("https://wikibitbsc.site/?ref=0x1234567890")
+  const [referralLink] = useState("https://www.wikibitbsc.xyz")
   const [copied, setCopied] = useState(false)
 
   const copyToClipboard = () => {
@@ -35,12 +30,12 @@ export default function ReferralScreen({ isWalletConnected }: ReferralScreenProp
   }
 
   const shareOnTwitter = () => {
-    const text = "Join me on WikiBit Finance and start earning passive income through staking! 🚀"
+    const text = "Join me on @WikiBitBsc Finance and start earning passive income through staking! 🚀"
     const url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(referralLink)}`
     window.open(url, "_blank")
   }
 
-  if (!isWalletConnected) {
+  if (isWalletConnected) {
     return (
       <div className="p-4 space-y-6">
         <div className="text-center">
@@ -55,7 +50,7 @@ export default function ReferralScreen({ isWalletConnected }: ReferralScreenProp
           <div className="w-16 h-16 bg-gray-800 rounded-2xl flex items-center justify-center mx-auto mb-4">
             <Users className="w-8 h-8 text-gray-400" />
           </div>
-          <h3 className="text-xl font-semibold mb-2">Connect Your Wallet</h3>
+          <h3 className="text-xl font-semibold text-white mb-2">Connect Your Wallet</h3>
           <p className="text-gray-400 mb-4">View your referral dashboard and earnings</p>
         </Card>
       </div>
@@ -74,7 +69,7 @@ export default function ReferralScreen({ isWalletConnected }: ReferralScreenProp
       </div>
 
       {/* Stats Cards */}
-      <div className="grid grid-cols-2 gap-4">
+      {/* <div className="grid grid-cols-2 gap-4">
         <Card className="bg-gray-900 border-gray-800 p-4">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center">
@@ -98,11 +93,11 @@ export default function ReferralScreen({ isWalletConnected }: ReferralScreenProp
             </div>
           </div>
         </Card>
-      </div>
+      </div> */}
 
       {/* Referral Link */}
       <Card className="bg-gray-900 border-gray-800 p-6">
-        <h3 className="text-lg font-semibold mb-4">Your Referral Link</h3>
+        <h3 className="text-lg font-semibold text-white mb-4">Your Referral Link</h3>
         <div className="space-y-3">
           <div className="flex gap-2">
             <Input value={referralLink} readOnly className="bg-gray-800 border-gray-700 text-white font-mono text-sm" />
@@ -137,7 +132,7 @@ export default function ReferralScreen({ isWalletConnected }: ReferralScreenProp
 
       {/* Commission Structure */}
       <Card className="bg-gray-900 border-gray-800 p-6">
-        <h3 className="text-lg font-semibold mb-4">Referral Commission Structure</h3>
+        <h3 className="text-lg font-semibold text-white mb-4">Referral Commission Structure</h3>
         <div className="space-y-3">
           <div className="grid grid-cols-3 gap-4 text-sm font-medium text-gray-400 pb-2 border-b border-gray-800">
             <span>Level</span>
@@ -159,7 +154,7 @@ export default function ReferralScreen({ isWalletConnected }: ReferralScreenProp
 
       {/* How It Works */}
       <Card className="bg-gray-900 border-gray-800 p-6">
-        <h3 className="text-lg font-semibold mb-4">How Referrals Work</h3>
+        <h3 className="text-lg text-white font-semibold mb-4">How Referrals Work</h3>
         <div className="space-y-3 text-sm text-gray-300">
           <div className="flex items-start gap-3">
             <div className="w-6 h-6 bg-yellow-400 rounded-full flex items-center justify-center text-black font-bold text-xs mt-0.5">

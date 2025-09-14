@@ -47,7 +47,7 @@ const gameCategories = [
 
 export default function GameScreen({ isWalletConnected }: GameScreenProps) {
   return (
-    <div className="p-4 space-y-6">
+    <div className="p-4 space-y-6 text-white">
       {/* Header */}
       <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-yellow-400 via-blue-500 to-purple-600 p-6 text-center">
         <div className="relative z-10">
@@ -73,7 +73,7 @@ export default function GameScreen({ isWalletConnected }: GameScreenProps) {
                 </div>
                 <div className="flex-1">
                   <div className="flex items-center gap-2 mb-2">
-                    <h3 className="text-lg font-semibold">{feature.title}</h3>
+                    <h3 className="text-lg text-white font-semibold">{feature.title}</h3>
                     <Badge className={`${feature.statusColor} text-white text-xs`}>{feature.status}</Badge>
                   </div>
                   <p className="text-gray-400 mb-3">{feature.description}</p>
@@ -90,13 +90,13 @@ export default function GameScreen({ isWalletConnected }: GameScreenProps) {
 
       {/* Planned Game Categories */}
       <Card className="bg-gray-900 border-gray-800 p-6">
-        <h3 className="text-lg font-semibold mb-4">Planned Game Categories</h3>
+        <h3 className="text-lg text-white font-semibold mb-4">Planned Game Categories</h3>
         <div className="grid grid-cols-2 gap-3">
           {gameCategories.map((category, index) => (
             <Button
               key={index}
               variant="outline"
-              className="border-gray-700 hover:bg-gray-800 justify-start bg-transparent h-12"
+              className="border-gray-700 text-white hover:bg-gray-800 justify-start bg-transparent h-12"
               disabled
             >
               <Star className="w-4 h-4 mr-2 text-yellow-400" />
@@ -108,7 +108,7 @@ export default function GameScreen({ isWalletConnected }: GameScreenProps) {
 
       {/* How Play2Earn Will Work */}
       <Card className="bg-gray-900 border-gray-800 p-6">
-        <h3 className="text-lg font-semibold mb-4">How Play2Earn Will Work</h3>
+        <h3 className="text-lg font-semibold text-white mb-4">How Play2Earn Will Work</h3>
         <div className="space-y-4 text-sm text-gray-300">
           <div className="flex items-start gap-3">
             <div className="w-2 h-2 bg-yellow-400 rounded-full mt-2"></div>
@@ -150,10 +150,10 @@ export default function GameScreen({ isWalletConnected }: GameScreenProps) {
 
       {/* Development Progress */}
       <Card className="bg-gray-900 border-gray-800 p-6">
-        <h3 className="text-lg font-semibold mb-4">Development Roadmap</h3>
+        <h3 className="text-lg font-semibold text-white mb-4">Development Roadmap</h3>
         <div className="space-y-4">
           <div className="flex items-center justify-between">
-            <span className="text-sm">Game Engine Integration</span>
+            <span className="text-sm text-white">Game Engine Integration</span>
             <div className="flex items-center gap-2">
               <div className="w-24 h-2 bg-gray-700 rounded-full overflow-hidden">
                 <div className="w-3/4 h-full bg-gradient-to-r from-yellow-400 to-blue-500"></div>
@@ -162,7 +162,7 @@ export default function GameScreen({ isWalletConnected }: GameScreenProps) {
             </div>
           </div>
           <div className="flex items-center justify-between">
-            <span className="text-sm">Smart Contract Development</span>
+            <span className="text-sm text-white">Smart Contract Development</span>
             <div className="flex items-center gap-2">
               <div className="w-24 h-2 bg-gray-700 rounded-full overflow-hidden">
                 <div className="w-1/2 h-full bg-gradient-to-r from-yellow-400 to-blue-500"></div>
@@ -171,7 +171,7 @@ export default function GameScreen({ isWalletConnected }: GameScreenProps) {
             </div>
           </div>
           <div className="flex items-center justify-between">
-            <span className="text-sm">UI/UX Design</span>
+            <span className="text-sm text-white">UI/UX Design</span>
             <div className="flex items-center gap-2">
               <div className="w-24 h-2 bg-gray-700 rounded-full overflow-hidden">
                 <div className="w-1/4 h-full bg-gradient-to-r from-yellow-400 to-blue-500"></div>
